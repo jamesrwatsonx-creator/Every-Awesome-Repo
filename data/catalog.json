@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "project": "Every Awesome Repo",
   "purpose": "Discover and evaluate reusable open-source resources for any future application idea",
-  "snapshot_date": "2026-12-07",
+  "snapshot_date": "2026-12-15",
   "provenance": "270 ranked category entries plus all 34 screenshot sources (five previously missing), deduplicated by repository identity",
   "notes": [
     "Star counts are a historical snapshot, not live ranks.",
@@ -275,15 +275,15 @@
         "investigation",
         "osint"
       ],
-      "stars": 31686,
-      "stars_checked_at": "2026-12-07",
+      "stars": 31889,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": ":scream: A curated list of amazingly awesome OSINT",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-11-29T22:05:08Z"
+      "pushed_at": "2026-12-14T00:09:01Z"
     },
     {
       "repository": "edoardottt/awesome-hacker-search-engines",
@@ -297,15 +297,15 @@
         "investigation",
         "osint"
       ],
-      "stars": 11615,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11626,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T10:03:19Z"
+      "pushed_at": "2026-12-10T20:25:23Z"
     },
     {
       "repository": "cipher387/osint_stuff_tool_collection",
@@ -319,15 +319,15 @@
         "investigation",
         "osint"
       ],
-      "stars": 9507,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9610,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collection of several hundred online tools for OSINT",
       "license_spdx_id": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-07T09:17:34Z"
+      "pushed_at": "2026-12-14T13:30:07Z"
     },
     {
       "repository": "Astrosp/Awesome-OSINT-List",
@@ -341,15 +341,15 @@
         "investigation",
         "osint"
       ],
-      "stars": 4767,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4785,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.",
       "license_spdx_id": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-12-05T15:15:49Z"
+      "pushed_at": "2026-12-15T04:26:53Z"
     },
     {
       "repository": "rawfilejson/awesome-osint-arsenal",
@@ -363,8 +363,8 @@
         "investigation",
         "osint"
       ],
-      "stars": 4449,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4678,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -385,8 +385,8 @@
         "investigation",
         "osint"
       ],
-      "stars": 2923,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2928,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -407,8 +407,8 @@
         "investigation",
         "osint"
       ],
-      "stars": 2449,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2454,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -429,8 +429,8 @@
         "investigation",
         "osint"
       ],
-      "stars": 1997,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2002,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -451,15 +451,15 @@
         "investigation",
         "osint"
       ],
-      "stars": 566,
-      "stars_checked_at": "2026-12-07",
+      "stars": 573,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-05T11:20:18Z"
+      "pushed_at": "2026-12-14T19:58:02Z"
     },
     {
       "repository": "tracelabs/awesome-osint",
@@ -473,8 +473,8 @@
         "investigation",
         "osint"
       ],
-      "stars": 453,
-      "stars_checked_at": "2026-12-07",
+      "stars": 460,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -495,15 +495,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 98920,
-      "stars_checked_at": "2026-12-07",
+      "stars": 99191,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collection of MCP servers.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T08:43:07Z"
+      "pushed_at": "2026-12-14T13:08:38Z"
     },
     {
       "repository": "yzfly/Awesome-MCP-ZH",
@@ -517,15 +517,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 7898,
-      "stars_checked_at": "2026-12-07",
+      "stars": 7917,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-14T04:16:03Z"
+      "pushed_at": "2026-12-11T12:27:58Z"
     },
     {
       "repository": "punkpeye/awesome-mcp-clients",
@@ -539,8 +539,8 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 6653,
-      "stars_checked_at": "2026-12-07",
+      "stars": 6664,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -561,8 +561,8 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 5854,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5861,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -583,8 +583,8 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 4421,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4427,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -605,15 +605,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 5135,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5767,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collection of remote MCP servers.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T08:43:45Z"
+      "pushed_at": "2026-12-14T13:10:13Z"
     },
     {
       "repository": "rohitg00/awesome-devops-mcp-servers",
@@ -628,7 +628,7 @@
         "tool-integration"
       ],
       "stars": 1029,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -649,15 +649,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 1260,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1360,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
-      "description": "A comprehensive collection of Model Context Protocol (MCP) servers",
+      "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T23:21:44Z"
+      "pushed_at": "2026-12-15T07:21:34Z"
     },
     {
       "repository": "ai-boost/awesome-a2a",
@@ -671,15 +671,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 717,
-      "stars_checked_at": "2026-12-07",
+      "stars": 722,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T08:52:51Z"
+      "pushed_at": "2026-12-14T08:57:04Z"
     },
     {
       "repository": "demcp/awesome-web3-mcp-servers",
@@ -693,8 +693,8 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 616,
-      "stars_checked_at": "2026-12-07",
+      "stars": 617,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -720,15 +720,15 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 147159,
-      "stars_checked_at": "2026-12-07",
+      "stars": 148127,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "license_spdx_id": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-05T06:13:02Z"
+      "pushed_at": "2026-12-11T20:29:35Z"
     },
     {
       "repository": "sickn33/agentic-awesome-skills",
@@ -742,15 +742,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 51013,
-      "stars_checked_at": "2026-12-07",
+      "stars": 51533,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T16:56:21Z"
+      "pushed_at": "2026-12-15T06:44:52Z"
     },
     {
       "repository": "github/awesome-copilot",
@@ -764,19 +764,19 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 41914,
-      "stars_checked_at": "2026-12-07",
+      "stars": 42135,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T22:14:38Z"
+      "pushed_at": "2026-12-15T04:19:49Z"
     },
     {
-      "repository": "VoltAgent/awesome-agent-skills",
-      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "repository": "VoltAgent/claude-code-skills",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
       "primary_category": "AI agents & specialized tools",
       "categories": [
         "AI agents & specialized tools"
@@ -786,15 +786,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 37894,
-      "stars_checked_at": "2026-12-07",
+      "stars": 38104,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
-      "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T15:21:13Z"
+      "pushed_at": "2026-12-13T03:13:19Z"
     },
     {
       "repository": "e2b-dev/awesome-ai-agents",
@@ -808,8 +808,8 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 31239,
-      "stars_checked_at": "2026-12-07",
+      "stars": 31330,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -830,8 +830,8 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 22694,
-      "stars_checked_at": "2026-12-07",
+      "stars": 22724,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -852,15 +852,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 17294,
-      "stars_checked_at": "2026-12-07",
+      "stars": 17318,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-03T20:26:13Z"
+      "pushed_at": "2026-12-15T07:05:56Z"
     },
     {
       "repository": "awesome-opencode/awesome-opencode",
@@ -874,8 +874,8 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 11233,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11312,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -896,15 +896,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 5112,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5122,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated catalogue of awesome agentic AI patterns",
       "license_spdx_id": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-06T17:53:02Z"
+      "pushed_at": "2026-12-15T04:10:22Z"
     },
     {
       "repository": "kyrolabs/awesome-agents",
@@ -918,15 +918,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 3034,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3049,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "🤖 Awesome list of AI Agents",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-12-03T03:58:41Z"
+      "pushed_at": "2026-12-09T12:42:43Z"
     },
     {
       "repository": "lorien/awesome-web-scraping",
@@ -940,15 +940,15 @@
         "data-extraction",
         "web-scraping"
       ],
-      "stars": 8258,
-      "stars_checked_at": "2026-12-07",
+      "stars": 8275,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "List of libraries, tools and APIs for web scraping and data processing.",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-07T23:28:52Z"
+      "pushed_at": "2026-12-13T14:07:50Z"
     },
     {
       "repository": "Germey/AwesomeWebScraping",
@@ -963,7 +963,7 @@
         "web-scraping"
       ],
       "stars": 266,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -984,8 +984,8 @@
         "data-extraction",
         "web-scraping"
       ],
-      "stars": 139,
-      "stars_checked_at": "2026-12-07",
+      "stars": 141,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1007,7 +1007,7 @@
         "web-scraping"
       ],
       "stars": 29,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1029,7 +1029,7 @@
         "web-scraping"
       ],
       "stars": 32,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1051,14 +1051,14 @@
         "web-scraping"
       ],
       "stars": 18,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "The definitive list of the latest libraries, tools, APIs and providers for web scraping. The only daily-updated collection of web scraping resources.",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-12-07T05:50:47Z"
+      "pushed_at": "2026-12-14T12:04:12Z"
     },
     {
       "repository": "edwardtay/awesome-scrapers",
@@ -1073,14 +1073,14 @@
         "web-scraping"
       ],
       "stars": 25,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "100+ web scraping tools sorted by job: AI extraction, stealth browsers, MCP servers for agents, proxies and CAPTCHA solving. Dead tools listed with what to use instead.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T18:37:30Z"
+      "pushed_at": "2026-12-15T00:45:13Z"
     },
     {
       "repository": "ipqwery/awesome-web-scraping",
@@ -1095,7 +1095,7 @@
         "web-scraping"
       ],
       "stars": 14,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1117,7 +1117,7 @@
         "web-scraping"
       ],
       "stars": 14,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1139,7 +1139,7 @@
         "web-scraping"
       ],
       "stars": 15,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1160,15 +1160,15 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 503540,
-      "stars_checked_at": "2026-12-07",
+      "stars": 504909,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collective list of free APIs",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-05T18:29:59Z"
+      "pushed_at": "2026-12-13T19:53:29Z"
     },
     {
       "repository": "awesomedata/awesome-public-datasets",
@@ -1182,15 +1182,15 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 80717,
-      "stars_checked_at": "2026-12-07",
+      "stars": 80923,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A topic-centric list of HQ open datasets.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T22:59:15Z"
+      "pushed_at": "2026-12-15T06:47:26Z"
     },
     {
       "repository": "public-api-lists/public-api-lists",
@@ -1204,8 +1204,8 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 16543,
-      "stars_checked_at": "2026-12-07",
+      "stars": 16586,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1226,15 +1226,15 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 9816,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9843,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collaborative list of public APIs for developers",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T23:08:23Z"
+      "pushed_at": "2026-12-15T07:30:13Z"
     },
     {
       "repository": "bytewax/awesome-public-real-time-datasets",
@@ -1248,15 +1248,15 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 3001,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3007,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A list of publicly available datasets with real-time data maintained by the team at bytewax.io",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-02T14:10:05Z"
+      "pushed_at": "2026-12-14T15:00:07Z"
     },
     {
       "repository": "jonathanwvd/awesome-industrial-datasets",
@@ -1270,8 +1270,8 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 656,
-      "stars_checked_at": "2026-12-07",
+      "stars": 660,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1292,15 +1292,15 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 464,
-      "stars_checked_at": "2026-12-07",
+      "stars": 463,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A list of free datasets that provide streaming data",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-12-04T15:19:36Z"
+      "pushed_at": "2026-12-09T09:28:30Z"
     },
     {
       "repository": "italia/awesome-italian-public-datasets",
@@ -1314,8 +1314,8 @@
         "open-data",
         "public-apis"
       ],
-      "stars": 337,
-      "stars_checked_at": "2026-12-07",
+      "stars": 338,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1337,7 +1337,7 @@
         "public-apis"
       ],
       "stars": 128,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1359,7 +1359,7 @@
         "public-apis"
       ],
       "stars": 41,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1381,8 +1381,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 5657,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5664,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1404,15 +1404,15 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 5410,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5421,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Long list of geospatial tools and resources",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-11-18T20:03:15Z"
+      "pushed_at": "2026-12-09T12:07:14Z"
     },
     {
       "repository": "softwareunderground/awesome-open-geoscience",
@@ -1427,8 +1427,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 1895,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1900,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1450,8 +1450,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 1396,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1399,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1473,8 +1473,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 1266,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1268,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1496,15 +1496,15 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 1260,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1261,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Community Datasets added by users and made available for use at large",
       "license_spdx_id": "CC-BY-4.0",
       "archived": false,
-      "pushed_at": "2026-12-06T21:23:59Z"
+      "pushed_at": "2026-12-14T04:29:14Z"
     },
     {
       "repository": "osmlab/awesome-openstreetmap",
@@ -1519,8 +1519,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 1034,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1036,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1542,8 +1542,8 @@
         "maps",
         "remote-sensing"
       ],
-      "stars": 423,
-      "stars_checked_at": "2026-12-07",
+      "stars": 424,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1566,7 +1566,7 @@
         "remote-sensing"
       ],
       "stars": 115,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1589,14 +1589,14 @@
         "remote-sensing"
       ],
       "stars": 76,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "This is the repo for open source geospatial data download sites.",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-12-04T21:14:25Z"
+      "pushed_at": "2026-12-09T19:38:25Z"
     },
     {
       "repository": "edgi-govdata-archiving/awesome-website-change-monitoring",
@@ -1611,7 +1611,7 @@
         "website-changes"
       ],
       "stars": 515,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1633,7 +1633,7 @@
         "website-changes"
       ],
       "stars": 7,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1655,7 +1655,7 @@
         "website-changes"
       ],
       "stars": 5,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1676,8 +1676,8 @@
         "monitoring",
         "website-changes"
       ],
-      "stars": 6,
-      "stars_checked_at": "2026-12-07",
+      "stars": 7,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1699,7 +1699,7 @@
         "website-changes"
       ],
       "stars": 1,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1721,7 +1721,7 @@
         "website-changes"
       ],
       "stars": 1,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1743,7 +1743,7 @@
         "website-changes"
       ],
       "stars": 1,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1765,7 +1765,7 @@
         "website-changes"
       ],
       "stars": 1,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1787,7 +1787,7 @@
         "website-changes"
       ],
       "stars": 0,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1809,7 +1809,7 @@
         "website-changes"
       ],
       "stars": 0,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1830,15 +1830,15 @@
         "entity-resolution",
         "knowledge-graphs"
       ],
-      "stars": 9330,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9351,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of data engineering tools for software developers",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T18:23:58Z"
+      "pushed_at": "2026-12-13T01:24:35Z"
     },
     {
       "repository": "husthuke/awesome-knowledge-graph",
@@ -1852,8 +1852,8 @@
         "entity-resolution",
         "knowledge-graphs"
       ],
-      "stars": 5187,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5186,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1874,8 +1874,8 @@
         "entity-resolution",
         "knowledge-graphs"
       ],
-      "stars": 3318,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3324,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1897,7 +1897,7 @@
         "knowledge-graphs"
       ],
       "stars": 1912,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1918,8 +1918,8 @@
         "entity-resolution",
         "knowledge-graphs"
       ],
-      "stars": 784,
-      "stars_checked_at": "2026-12-07",
+      "stars": 785,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1941,7 +1941,7 @@
         "knowledge-graphs"
       ],
       "stars": 635,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1962,8 +1962,8 @@
         "entity-resolution",
         "knowledge-graphs"
       ],
-      "stars": 545,
-      "stars_checked_at": "2026-12-07",
+      "stars": 546,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -1985,7 +1985,7 @@
         "knowledge-graphs"
       ],
       "stars": 511,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2007,7 +2007,7 @@
         "knowledge-graphs"
       ],
       "stars": 141,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2051,8 +2051,8 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 3031,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3032,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2074,15 +2074,15 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 2698,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2705,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "An Awesome List for getting started with web archiving",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-11-06T00:44:30Z"
+      "pushed_at": "2026-12-15T01:15:39Z"
     },
     {
       "repository": "thenaturalist/awesome-business-intelligence",
@@ -2097,8 +2097,8 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 2341,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2342,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2120,8 +2120,8 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 2266,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2263,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2143,8 +2143,8 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 1639,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1642,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2166,8 +2166,8 @@
         "business-intelligence",
         "forecasting"
       ],
-      "stars": 321,
-      "stars_checked_at": "2026-12-07",
+      "stars": 333,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2190,7 +2190,7 @@
         "forecasting"
       ],
       "stars": 149,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2213,7 +2213,7 @@
         "forecasting"
       ],
       "stars": 18,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2236,7 +2236,7 @@
         "forecasting"
       ],
       "stars": 3,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2259,7 +2259,7 @@
         "forecasting"
       ],
       "stars": 5,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2281,15 +2281,15 @@
         "ui",
         "ux"
       ],
-      "stars": 136793,
-      "stars_checked_at": "2026-12-07",
+      "stars": 140646,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-06T17:23:54Z"
+      "pushed_at": "2026-12-11T11:18:58Z"
     },
     {
       "repository": "wasabeef/awesome-android-ui",
@@ -2304,8 +2304,8 @@
         "ui",
         "ux"
       ],
-      "stars": 58844,
-      "stars_checked_at": "2026-12-07",
+      "stars": 58956,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2327,8 +2327,8 @@
         "ui",
         "ux"
       ],
-      "stars": 42146,
-      "stars_checked_at": "2026-12-07",
+      "stars": 42225,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2350,8 +2350,8 @@
         "ui",
         "ux"
       ],
-      "stars": 26504,
-      "stars_checked_at": "2026-12-07",
+      "stars": 26561,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2373,15 +2373,15 @@
         "ui",
         "ux"
       ],
-      "stars": 20916,
-      "stars_checked_at": "2026-12-07",
+      "stars": 20952,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome things related to shadcn/ui.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T09:47:25Z"
+      "pushed_at": "2026-12-14T21:16:27Z"
     },
     {
       "repository": "gztchan/awesome-design",
@@ -2396,8 +2396,8 @@
         "ui",
         "ux"
       ],
-      "stars": 17868,
-      "stars_checked_at": "2026-12-07",
+      "stars": 17902,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2423,8 +2423,8 @@
         "ui",
         "ux"
       ],
-      "stars": 11236,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11238,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2446,8 +2446,8 @@
         "ui",
         "ux"
       ],
-      "stars": 8657,
-      "stars_checked_at": "2026-12-07",
+      "stars": 8665,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2469,8 +2469,8 @@
         "ui",
         "ux"
       ],
-      "stars": 4815,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4864,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2492,8 +2492,8 @@
         "ui",
         "ux"
       ],
-      "stars": 3714,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3716,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2514,8 +2514,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 75514,
-      "stars_checked_at": "2026-12-07",
+      "stars": 75583,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2536,8 +2536,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 49051,
-      "stars_checked_at": "2026-12-07",
+      "stars": 49097,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2558,15 +2558,15 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 15238,
-      "stars_checked_at": "2026-12-07",
+      "stars": 15243,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "😎 Awesome things related to Tailwind CSS",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-10-27T06:37:59Z"
+      "pushed_at": "2026-12-10T20:51:36Z"
     },
     {
       "repository": "unicodeveloper/awesome-nextjs",
@@ -2580,8 +2580,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 11107,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11103,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2602,8 +2602,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 10287,
-      "stars_checked_at": "2026-12-07",
+      "stars": 10286,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2624,8 +2624,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 9611,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9614,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2646,15 +2646,15 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 5672,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5677,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": ":art: A curated contents of amazing CSS :)",
       "license_spdx_id": "CC-BY-SA-4.0",
       "archived": false,
-      "pushed_at": "2026-11-24T10:00:50Z"
+      "pushed_at": "2026-12-10T08:25:28Z"
     },
     {
       "repository": "JingwenTian/awesome-frontend",
@@ -2668,8 +2668,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 1743,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1744,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2690,8 +2690,8 @@
         "interactive-experiences",
         "web-development"
       ],
-      "stars": 1285,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1287,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2713,7 +2713,7 @@
         "web-development"
       ],
       "stars": 475,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2734,8 +2734,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 62147,
-      "stars_checked_at": "2026-12-07",
+      "stars": 62222,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2756,8 +2756,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 54238,
-      "stars_checked_at": "2026-12-07",
+      "stars": 54302,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2779,7 +2779,7 @@
         "mobile"
       ],
       "stars": 35720,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2800,8 +2800,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 12516,
-      "stars_checked_at": "2026-12-07",
+      "stars": 12538,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2822,8 +2822,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 5795,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5797,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2844,8 +2844,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 5534,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5531,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2866,8 +2866,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 5479,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5477,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2889,7 +2889,7 @@
         "mobile"
       ],
       "stars": 5270,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2910,8 +2910,8 @@
         "desktop",
         "mobile"
       ],
-      "stars": 3207,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3212,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -2933,15 +2933,15 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 338660,
-      "stars_checked_at": "2026-12-07",
+      "stars": 340168,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-05T17:10:40Z"
+      "pushed_at": "2026-12-10T19:51:30Z"
     },
     {
       "repository": "avelino/awesome-go",
@@ -2956,15 +2956,15 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 198192,
-      "stars_checked_at": "2026-12-07",
+      "stars": 199657,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-06T11:36:28Z"
+      "pushed_at": "2026-12-15T07:10:56Z"
     },
     {
       "repository": "sindresorhus/awesome-nodejs",
@@ -2979,8 +2979,8 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 67749,
-      "stars_checked_at": "2026-12-07",
+      "stars": 67818,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3002,15 +3002,15 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 61187,
-      "stars_checked_at": "2026-12-07",
+      "stars": 61451,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of Rust code and resources.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T20:04:38Z"
+      "pushed_at": "2026-12-14T16:05:07Z"
     },
     {
       "repository": "mahmoud/awesome-python-applications",
@@ -3025,8 +3025,8 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 18216,
-      "stars_checked_at": "2026-12-07",
+      "stars": 18229,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3048,8 +3048,8 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 5595,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5592,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3071,8 +3071,8 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 3507,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3512,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3094,8 +3094,8 @@
         "frameworks",
         "full-stack"
       ],
-      "stars": 1639,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1641,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3118,7 +3118,7 @@
         "full-stack"
       ],
       "stars": 33,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3141,7 +3141,7 @@
         "full-stack"
       ],
       "stars": 8,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3163,15 +3163,15 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 74980,
-      "stars_checked_at": "2026-12-07",
+      "stars": 75017,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-07T15:08:23Z"
+      "pushed_at": "2026-12-13T18:42:20Z"
     },
     {
       "repository": "Hannibal046/Awesome-LLM",
@@ -3186,8 +3186,8 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 27543,
-      "stars_checked_at": "2026-12-07",
+      "stars": 27552,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3209,8 +3209,8 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 22792,
-      "stars_checked_at": "2026-12-07",
+      "stars": 22797,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3232,8 +3232,8 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 21143,
-      "stars_checked_at": "2026-12-07",
+      "stars": 21163,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3255,15 +3255,15 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 9178,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9205,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources. ",
       "license_spdx_id": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-07T14:03:47Z"
+      "pushed_at": "2026-12-12T10:35:42Z"
     },
     {
       "repository": "tensorchord/Awesome-LLMOps",
@@ -3279,7 +3279,7 @@
         "rag"
       ],
       "stars": 5990,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3301,8 +3301,8 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 2687,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2688,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3325,7 +3325,7 @@
         "rag"
       ],
       "stars": 1664,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3347,15 +3347,15 @@
         "model-evaluation",
         "rag"
       ],
-      "stars": 1376,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1377,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Awesome-LLM-RAG: a curated list of advanced retrieval augmented generation (RAG) in Large Language Models",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-11-26T19:19:39Z"
+      "pushed_at": "2026-12-13T16:39:10Z"
     },
     {
       "repository": "aishwaryanr/awesome-generative-ai-guide",
@@ -3369,8 +3369,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 30540,
-      "stars_checked_at": "2026-12-07",
+      "stars": 30639,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3391,8 +3391,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 12886,
-      "stars_checked_at": "2026-12-07",
+      "stars": 12907,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3413,15 +3413,15 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 9312,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9314,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "The Generative AI Landscape - A Collection of Awesome Generative AI Applications",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-11-27T23:15:01Z"
+      "pushed_at": "2026-12-11T10:28:43Z"
     },
     {
       "repository": "JimmyLv/awesome-nano-banana",
@@ -3435,8 +3435,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 8779,
-      "stars_checked_at": "2026-12-07",
+      "stars": 8777,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3457,8 +3457,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 5859,
-      "stars_checked_at": "2026-12-07",
+      "stars": 5861,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3479,8 +3479,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 3584,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3587,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3501,8 +3501,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 1823,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1825,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3523,8 +3523,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 750,
-      "stars_checked_at": "2026-12-07",
+      "stars": 751,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3545,8 +3545,8 @@
         "generative-ai",
         "image-video"
       ],
-      "stars": 872,
-      "stars_checked_at": "2026-12-07",
+      "stars": 898,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3568,7 +3568,7 @@
         "image-video"
       ],
       "stars": 107,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3591,7 +3591,7 @@
         "voice"
       ],
       "stars": 3133,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3613,8 +3613,8 @@
         "speech",
         "voice"
       ],
-      "stars": 2443,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2444,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3637,7 +3637,7 @@
         "voice"
       ],
       "stars": 1881,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3659,8 +3659,8 @@
         "speech",
         "voice"
       ],
-      "stars": 1253,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1255,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3682,8 +3682,8 @@
         "speech",
         "voice"
       ],
-      "stars": 842,
-      "stars_checked_at": "2026-12-07",
+      "stars": 843,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3706,7 +3706,7 @@
         "voice"
       ],
       "stars": 568,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3729,7 +3729,7 @@
         "voice"
       ],
       "stars": 410,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3751,8 +3751,8 @@
         "speech",
         "voice"
       ],
-      "stars": 294,
-      "stars_checked_at": "2026-12-07",
+      "stars": 295,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3775,7 +3775,7 @@
         "voice"
       ],
       "stars": 49,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3798,7 +3798,7 @@
         "voice"
       ],
       "stars": 23,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3819,8 +3819,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 26726,
-      "stars_checked_at": "2026-12-07",
+      "stars": 26829,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3841,8 +3841,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 7241,
-      "stars_checked_at": "2026-12-07",
+      "stars": 7247,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3863,8 +3863,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 3011,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3015,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3885,15 +3885,15 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 2903,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2907,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Curated Awesome list about Network Automation",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-11-11T22:19:27Z"
+      "pushed_at": "2026-12-15T05:09:11Z"
     },
     {
       "repository": "dariubs/awesome-workflow-automation",
@@ -3907,8 +3907,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 1270,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1275,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3929,8 +3929,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 1232,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1233,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3952,7 +3952,7 @@
         "workflows"
       ],
       "stars": 1015,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3973,8 +3973,8 @@
         "orchestration",
         "workflows"
       ],
-      "stars": 663,
-      "stars_checked_at": "2026-12-07",
+      "stars": 664,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -3996,7 +3996,7 @@
         "workflows"
       ],
       "stars": 416,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4018,7 +4018,7 @@
         "workflows"
       ],
       "stars": 89,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4039,8 +4039,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 12204,
-      "stars_checked_at": "2026-12-07",
+      "stars": 12205,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4061,8 +4061,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 11280,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11292,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4083,8 +4083,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 4475,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4479,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4105,8 +4105,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 2742,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2744,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4127,8 +4127,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 1419,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1420,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4150,7 +4150,7 @@
         "visualization"
       ],
       "stars": 888,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4171,8 +4171,8 @@
         "databases",
         "visualization"
       ],
-      "stars": 214,
-      "stars_checked_at": "2026-12-07",
+      "stars": 215,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4194,7 +4194,7 @@
         "visualization"
       ],
       "stars": 214,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4216,7 +4216,7 @@
         "visualization"
       ],
       "stars": 20,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4238,7 +4238,7 @@
         "visualization"
       ],
       "stars": 15,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4260,7 +4260,7 @@
         "payments"
       ],
       "stars": 639,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4281,8 +4281,8 @@
         "fintech",
         "payments"
       ],
-      "stars": 550,
-      "stars_checked_at": "2026-12-07",
+      "stars": 551,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4304,7 +4304,7 @@
         "payments"
       ],
       "stars": 468,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4325,15 +4325,15 @@
         "fintech",
         "payments"
       ],
-      "stars": 472,
-      "stars_checked_at": "2026-12-07",
+      "stars": 477,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of tools and resources for Amazon sellers.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T06:10:46Z"
+      "pushed_at": "2026-12-14T19:35:34Z"
     },
     {
       "repository": "lukecav/awesome-woocommerce",
@@ -4348,7 +4348,7 @@
         "payments"
       ],
       "stars": 446,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4369,8 +4369,8 @@
         "fintech",
         "payments"
       ],
-      "stars": 444,
-      "stars_checked_at": "2026-12-07",
+      "stars": 443,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4392,7 +4392,7 @@
         "payments"
       ],
       "stars": 135,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4413,8 +4413,8 @@
         "fintech",
         "payments"
       ],
-      "stars": 78,
-      "stars_checked_at": "2026-12-07",
+      "stars": 79,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4436,7 +4436,7 @@
         "payments"
       ],
       "stars": 72,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4458,7 +4458,7 @@
         "payments"
       ],
       "stars": 53,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4479,8 +4479,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 8566,
-      "stars_checked_at": "2026-12-07",
+      "stars": 8585,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4501,8 +4501,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 7340,
-      "stars_checked_at": "2026-12-07",
+      "stars": 7381,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4523,15 +4523,15 @@
         "growth",
         "marketing"
       ],
-      "stars": 2889,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2900,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-10-21T02:18:51Z"
+      "pushed_at": "2026-12-12T02:37:22Z"
     },
     {
       "repository": "serpapi/awesome-seo-tools",
@@ -4545,8 +4545,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 1169,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1173,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4567,8 +4567,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 899,
-      "stars_checked_at": "2026-12-07",
+      "stars": 902,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4589,8 +4589,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 522,
-      "stars_checked_at": "2026-12-07",
+      "stars": 524,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4611,8 +4611,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 426,
-      "stars_checked_at": "2026-12-07",
+      "stars": 430,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4633,8 +4633,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 330,
-      "stars_checked_at": "2026-12-07",
+      "stars": 331,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4655,8 +4655,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 328,
-      "stars_checked_at": "2026-12-07",
+      "stars": 330,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4677,8 +4677,8 @@
         "growth",
         "marketing"
       ],
-      "stars": 146,
-      "stars_checked_at": "2026-12-07",
+      "stars": 145,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4699,15 +4699,15 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 344152,
-      "stars_checked_at": "2026-12-07",
+      "stars": 346343,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-06T11:51:14Z"
+      "pushed_at": "2026-12-13T11:57:48Z"
     },
     {
       "repository": "trimstray/the-book-of-secret-knowledge",
@@ -4721,8 +4721,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 264363,
-      "stars_checked_at": "2026-12-07",
+      "stars": 266097,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4743,8 +4743,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 76291,
-      "stars_checked_at": "2026-12-07",
+      "stars": 76474,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4765,8 +4765,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 35904,
-      "stars_checked_at": "2026-12-07",
+      "stars": 35957,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4787,8 +4787,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 16149,
-      "stars_checked_at": "2026-12-07",
+      "stars": 16156,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4809,8 +4809,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 14306,
-      "stars_checked_at": "2026-12-07",
+      "stars": 14309,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4831,8 +4831,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 13810,
-      "stars_checked_at": "2026-12-07",
+      "stars": 13827,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4853,15 +4853,15 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 4478,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4493,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome DevOps platforms, tools, practices and resources",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T06:13:04Z"
+      "pushed_at": "2026-12-15T06:11:29Z"
     },
     {
       "repository": "ligurio/awesome-ci",
@@ -4875,8 +4875,8 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 4189,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4188,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4897,15 +4897,15 @@
         "devops",
         "selfhosting"
       ],
-      "stars": 2557,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2556,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list for awesome cloud native tools, software and tutorials.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T13:59:23Z"
+      "pushed_at": "2026-12-14T13:54:38Z"
     },
     {
       "repository": "Hack-with-Github/Awesome-Hacking",
@@ -4920,8 +4920,8 @@
         "security",
         "testing"
       ],
-      "stars": 127591,
-      "stars_checked_at": "2026-12-07",
+      "stars": 128219,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4943,15 +4943,15 @@
         "security",
         "testing"
       ],
-      "stars": 20428,
-      "stars_checked_at": "2026-12-07",
+      "stars": 20478,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-03T14:55:50Z"
+      "pushed_at": "2026-12-15T05:11:53Z"
     },
     {
       "repository": "sbilly/awesome-security",
@@ -4966,8 +4966,8 @@
         "security",
         "testing"
       ],
-      "stars": 15215,
-      "stars_checked_at": "2026-12-07",
+      "stars": 15254,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -4989,8 +4989,8 @@
         "security",
         "testing"
       ],
-      "stars": 14139,
-      "stars_checked_at": "2026-12-07",
+      "stars": 14167,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5012,8 +5012,8 @@
         "security",
         "testing"
       ],
-      "stars": 10928,
-      "stars_checked_at": "2026-12-07",
+      "stars": 10945,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5035,15 +5035,15 @@
         "security",
         "testing"
       ],
-      "stars": 10176,
-      "stars_checked_at": "2026-12-07",
+      "stars": 10187,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "🦄  A curated list of privacy & security-focused software and services",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-05T14:06:18Z"
+      "pushed_at": "2026-12-14T23:13:21Z"
     },
     {
       "repository": "meirwah/awesome-incident-response",
@@ -5058,8 +5058,8 @@
         "security",
         "testing"
       ],
-      "stars": 9642,
-      "stars_checked_at": "2026-12-07",
+      "stars": 9663,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5082,13 +5082,13 @@
         "testing"
       ],
       "stars": 7164,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of resources for learning about application security",
       "license_spdx_id": "MIT",
-      "archived": false,
+      "archived": true,
       "pushed_at": "2026-11-25T07:52:42Z"
     },
     {
@@ -5104,15 +5104,15 @@
         "security",
         "testing"
       ],
-      "stars": 2337,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2339,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "👤 Identity and Access Management knowledge for cloud platforms",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T15:54:38Z"
+      "pushed_at": "2026-12-14T21:19:01Z"
     },
     {
       "repository": "pomerium/awesome-zero-trust",
@@ -5128,7 +5128,7 @@
         "testing"
       ],
       "stars": 776,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5149,8 +5149,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 18940,
-      "stars_checked_at": "2026-12-07",
+      "stars": 18936,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5171,8 +5171,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 10910,
-      "stars_checked_at": "2026-12-07",
+      "stars": 10912,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5193,8 +5193,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 3776,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3777,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5215,8 +5215,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 2830,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2829,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5237,8 +5237,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 1672,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1674,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5259,8 +5259,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 1485,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1482,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5281,8 +5281,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 1419,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1420,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5303,8 +5303,8 @@
         "decentralization",
         "web3"
       ],
-      "stars": 1023,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1025,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5325,15 +5325,15 @@
         "decentralization",
         "web3"
       ],
-      "stars": 906,
-      "stars_checked_at": "2026-12-07",
+      "stars": 909,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome Web3 resources, libraries, tools and more.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T11:23:12Z"
+      "pushed_at": "2026-12-14T19:30:17Z"
     },
     {
       "repository": "Mikerah/awesome-foundations-of-DeFi",
@@ -5348,7 +5348,7 @@
         "web3"
       ],
       "stars": 229,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5369,15 +5369,15 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 17980,
-      "stars_checked_at": "2026-12-07",
+      "stars": 18033,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": ":video_game: :pencil: A list of Game Development resources to make magic happen.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T15:11:25Z"
+      "pushed_at": "2026-12-11T19:53:48Z"
     },
     {
       "repository": "RyanNielson/awesome-unity",
@@ -5392,7 +5392,7 @@
         "spatial-computing"
       ],
       "stars": 7083,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5413,15 +5413,15 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 13824,
-      "stars_checked_at": "2026-12-07",
+      "stars": 15356,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
-      "description": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
+      "description": "Game development agent skills for Claude Code, Codex, Cursor and more. 82 skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
       "license_spdx_id": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-07T16:38:58Z"
+      "pushed_at": "2026-12-15T03:24:59Z"
     },
     {
       "repository": "gbdev/awesome-gbdev",
@@ -5435,15 +5435,15 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 4560,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4564,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.",
       "license_spdx_id": "GPL-3.0",
       "archived": false,
-      "pushed_at": "2026-11-19T22:28:32Z"
+      "pushed_at": "2026-12-10T19:33:42Z"
     },
     {
       "repository": "baba-s/awesome-unity-open-source-on-github",
@@ -5457,8 +5457,8 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 4491,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4494,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5479,8 +5479,8 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 3632,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3647,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5501,8 +5501,8 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 3253,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3263,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5523,8 +5523,8 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 1464,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1473,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5545,8 +5545,8 @@
         "simulation",
         "spatial-computing"
       ],
-      "stars": 1369,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1371,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5568,7 +5568,7 @@
         "spatial-computing"
       ],
       "stars": 571,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5590,8 +5590,8 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 8224,
-      "stars_checked_at": "2026-12-07",
+      "stars": 8226,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5613,8 +5613,8 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 7349,
-      "stars_checked_at": "2026-12-07",
+      "stars": 7362,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5636,15 +5636,15 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 4638,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4642,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Awesome IoT. A collaborative list of great resources about IoT Framework, Library,  OS, Platform",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T09:57:56Z"
+      "pushed_at": "2026-12-14T15:51:34Z"
     },
     {
       "repository": "GT-RIPL/Awesome-LLM-Robotics",
@@ -5659,8 +5659,8 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 4510,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4515,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5682,15 +5682,15 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 3133,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3142,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": ":sunglasses: A curated list of robotics libraries and software",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T08:19:31Z"
+      "pushed_at": "2026-12-15T04:37:27Z"
     },
     {
       "repository": "YanjieZe/awesome-humanoid-robot-learning",
@@ -5705,15 +5705,15 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 2927,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2938,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A Paper List for Humanoid Robot Learning.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T15:42:59Z"
+      "pushed_at": "2026-12-15T05:25:59Z"
     },
     {
       "repository": "fkromer/awesome-ros2",
@@ -5751,15 +5751,15 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 1931,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1937,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥",
       "license_spdx_id": "Apache-2.0",
       "archived": false,
-      "pushed_at": "2026-12-04T02:16:02Z"
+      "pushed_at": "2026-12-14T06:00:55Z"
     },
     {
       "repository": "mjyc/awesome-robotics-projects",
@@ -5774,8 +5774,8 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 1858,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1866,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5797,8 +5797,8 @@
         "physical-ai",
         "robotics"
       ],
-      "stars": 1910,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1920,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5819,15 +5819,15 @@
         "industry-tools",
         "science"
       ],
-      "stars": 30393,
-      "stars_checked_at": "2026-12-07",
+      "stars": 30417,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": ":memo: An awesome Data Science repository to learn and apply for real world problems.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-04T20:01:11Z"
+      "pushed_at": "2026-12-13T21:05:17Z"
     },
     {
       "repository": "lusfern/awesome-education",
@@ -5841,8 +5841,8 @@
         "industry-tools",
         "science"
       ],
-      "stars": 2219,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2222,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5863,15 +5863,15 @@
         "industry-tools",
         "science"
       ],
-      "stars": 2139,
-      "stars_checked_at": "2026-12-07",
+      "stars": 2153,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.",
       "license_spdx_id": "MIT",
       "archived": false,
-      "pushed_at": "2026-12-07T08:32:11Z"
+      "pushed_at": "2026-12-14T08:36:31Z"
     },
     {
       "repository": "yrgo/awesome-educational-games",
@@ -5885,8 +5885,8 @@
         "industry-tools",
         "science"
       ],
-      "stars": 1212,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1214,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5908,7 +5908,7 @@
         "science"
       ],
       "stars": 917,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5930,7 +5930,7 @@
         "science"
       ],
       "stars": 908,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5951,8 +5951,8 @@
         "industry-tools",
         "science"
       ],
-      "stars": 785,
-      "stars_checked_at": "2026-12-07",
+      "stars": 789,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5974,7 +5974,7 @@
         "science"
       ],
       "stars": 426,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -5995,8 +5995,8 @@
         "industry-tools",
         "science"
       ],
-      "stars": 225,
-      "stars_checked_at": "2026-12-07",
+      "stars": 227,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6018,7 +6018,7 @@
         "science"
       ],
       "stars": 219,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6039,8 +6039,8 @@
         "documentation",
         "productivity"
       ],
-      "stars": 549103,
-      "stars_checked_at": "2026-12-07",
+      "stars": 552906,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6061,15 +6061,15 @@
         "documentation",
         "productivity"
       ],
-      "stars": 59590,
-      "stars_checked_at": "2026-12-07",
+      "stars": 60055,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-07T21:05:31Z"
+      "pushed_at": "2026-12-15T06:13:02Z"
     },
     {
       "repository": "agarrharr/awesome-cli-apps",
@@ -6083,8 +6083,8 @@
         "documentation",
         "productivity"
       ],
-      "stars": 20683,
-      "stars_checked_at": "2026-12-07",
+      "stars": 20701,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6105,15 +6105,15 @@
         "documentation",
         "productivity"
       ],
-      "stars": 4004,
-      "stars_checked_at": "2026-12-07",
+      "stars": 4007,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Curated list of AI-powered developer tools.",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-08-27T15:25:27Z"
+      "pushed_at": "2026-12-14T18:47:08Z"
     },
     {
       "repository": "stefanbuck/awesome-browser-extensions-for-github",
@@ -6127,8 +6127,8 @@
         "documentation",
         "productivity"
       ],
-      "stars": 3335,
-      "stars_checked_at": "2026-12-07",
+      "stars": 3337,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6149,15 +6149,15 @@
         "documentation",
         "productivity"
       ],
-      "stars": 1911,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1923,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of awesome developer-first tools products.",
       "license_spdx_id": "NOASSERTION",
       "archived": false,
-      "pushed_at": "2026-12-07T20:44:48Z"
+      "pushed_at": "2026-12-14T16:21:21Z"
     },
     {
       "repository": "open-saas-directory/awesome-native-macosx-apps",
@@ -6171,8 +6171,8 @@
         "documentation",
         "productivity"
       ],
-      "stars": 1717,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1735,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6193,15 +6193,15 @@
         "documentation",
         "productivity"
       ],
-      "stars": 1517,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1539,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. ",
       "license_spdx_id": null,
       "archived": false,
-      "pushed_at": "2026-12-07T21:14:14Z"
+      "pushed_at": "2026-12-15T04:17:42Z"
     },
     {
       "repository": "ml-tooling/best-of-python-dev",
@@ -6215,15 +6215,15 @@
         "documentation",
         "productivity"
       ],
-      "stars": 1323,
-      "stars_checked_at": "2026-12-07",
+      "stars": 1324,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "🏆 A ranked list of awesome python developer tools and libraries. Updated weekly.",
       "license_spdx_id": "CC-BY-SA-4.0",
       "archived": false,
-      "pushed_at": "2026-12-04T08:45:15Z"
+      "pushed_at": "2026-12-11T07:12:24Z"
     },
     {
       "repository": "devtoolsd/awesome-devtools",
@@ -6237,8 +6237,8 @@
         "documentation",
         "productivity"
       ],
-      "stars": 694,
-      "stars_checked_at": "2026-12-07",
+      "stars": 695,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": false,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6260,7 +6260,7 @@
         "tool-integration"
       ],
       "stars": 3,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6281,15 +6281,15 @@
         "mcp",
         "tool-integration"
       ],
-      "stars": 362,
-      "stars_checked_at": "2026-12-07",
+      "stars": 545,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T22:40:32Z"
+      "pushed_at": "2026-12-15T03:43:16Z"
     },
     {
       "repository": "ianwieds/awesome-ai-agents",
@@ -6303,15 +6303,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 10,
-      "stars_checked_at": "2026-12-07",
+      "stars": 11,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "A curated list of AI agent frameworks, coding agents, browser agents, tools, platforms and research.",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T01:01:39Z"
+      "pushed_at": "2026-12-15T01:06:30Z"
     },
     {
       "repository": "korchasa/awesome-ai-agents",
@@ -6325,15 +6325,15 @@
         "agent-skills",
         "ai-agents"
       ],
-      "stars": 48,
-      "stars_checked_at": "2026-12-07",
+      "stars": 49,
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
       "description": "This curated list focuses on tools and frameworks for building AI agents",
       "license_spdx_id": "CC0-1.0",
       "archived": false,
-      "pushed_at": "2026-12-07T04:12:47Z"
+      "pushed_at": "2026-12-14T04:08:04Z"
     },
     {
       "repository": "jasonniebauer/awesome-public-data-sources",
@@ -6348,7 +6348,7 @@
         "public-apis"
       ],
       "stars": 3,
-      "stars_checked_at": "2026-12-07",
+      "stars_checked_at": "2026-12-15",
       "original_screenshot": true,
       "source_kind": "external-curated-collection",
       "review_status": "linked-not-audited",
@@ -6358,5 +6358,5 @@
       "pushed_at": "2026-03-29T22:40:53Z"
     }
   ],
-  "metadata_refreshed_at": "2026-12-07T23:55:33+00:00"
+  "metadata_refreshed_at": "2026-12-15T07:50:50+00:00"
 }
